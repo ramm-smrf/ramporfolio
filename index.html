@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ramlie Sarmiento — Full-Stack Developer and Graphics Designer based in Digos City, Davao del Sur." />
+  <title>MyPortfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="design/style.css" />
+</head>
+<body>
+
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <div class="nav-in">
+      <div class="logo">
+        <div class="logo-sq">RS</div>
+        <span class="logo-lbl">Portfolio</span>
+      </div>
+      <ul class="nav-ul">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certs</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-r">
+        <button class="tgl-btn" id="themeToggle" title="Toggle dark/light mode" aria-label="Toggle theme">
+          <i class="fas fa-moon tgl-ico ico-moon"></i>
+          <i class="fas fa-sun  tgl-ico ico-sun"></i>
+        </button>
+        <button class="hire-btn">Hire Me</button>
+        <button class="hamburger" id="hamburger" aria-expanded="false" aria-label="Open menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<div class="mob-nav" id="mobileNav">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#certifications">Certifications</a>
+  <a href="#experience">Experience</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<section class="hero" id="home">
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="container">
+    <div class="hero-in">
+      <div>
+        <div class="eyebrow"><span class="edot"></span> Hello, I'm</div>
+        <h1 class="hero-h1">Ramlie<br><span class="dim">Sarmiento</span></h1>
+        <p class="hero-p">Full-Stack Developer &amp; Graphics Designer based in Digos City. I craft clean, functional digital experiences that blend creativity with code.</p>
+        <div class="hero-btns">
+          <a href="#projects" class="btn-solid"><i class="fas fa-eye"></i> View My Work</a>
+          <a href="#contact"  class="btn-ghost"><i class="fas fa-paper-plane"></i> Contact Me</a>
+        </div>
+        <div class="hero-stats">
+          <div><div class="stat-num">3+</div><div class="stat-lbl">Projects</div></div>
+          <div><div class="stat-num">3+</div><div class="stat-lbl">Clients</div></div>
+          <div><div class="stat-num">2+</div><div class="stat-lbl">Years Exp.</div></div>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <div class="photo-wrap">
+          <img src="images/picram.png" alt="Ramlie Sarmiento" />
+          <div class="photo-overlay"></div>
+          <div class="photo-status"><span class="status-dot"></span> Available for Work</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="alt-bg">
+  <div class="container">
+    <div class="about-grid fade">
+      <div class="about-img">
+        <img src="images/genram.png" alt="Ramlie at work" />
+        <div class="about-img-ov"></div>
+      </div>
+      <div class="about-text">
+        <span class="sec-tag">About Me</span>
+        <h2 class="sec-h">Turning Vision<br>Into Reality</h2>
+        <p>I'm a passionate full-stack developer and graphics designer with over 2 years of experience creating web applications that look great and perform exceptionally. Based in Digos City, Davao del Sur.</p>
+        <p>I believe in clean, efficient code and user-centered design. Every project I undertake is approached with attention to detail and a commitment to delivering beyond expectations.</p>
+        <div class="info-grid">
+          <div class="info-box"><span>Name</span><strong>Ramlie Sarmiento</strong></div>
+          <div class="info-box"><span>Location</span><strong>Cogon, Digos City, Davao del Sur</strong></div>
+          <div class="info-box"><span>Email</span><strong>ramliesarmiento04@gmail.com</strong></div>
+          <div class="info-box"><span>Status</span><strong><span class="edot" style="background:#22c55e;flex-shrink:0;"></span>Available</strong></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="container">
+    <div class="sec-hd fade">
+      <span class="sec-tag">Expertise</span>
+      <h2 class="sec-h">Technical Skills</h2>
+      <p class="sec-d">Mastering the tools that bring ideas to life</p>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-card fade">
+        <h3><i class="fas fa-code"></i> Frontend Development</h3>
+        <div class="skill-bar-wrap"><div class="skill-info"><span>HTML5</span><span>95%</span></div><div class="skill-track"><div class="skill-fill" data-w="95"></div></div></div>
+        <div class="skill-bar-wrap"><div class="skill-info"><span>CSS3 / SASS</span><span>90%</span></div><div class="skill-track"><div class="skill-fill" data-w="90"></div></div></div>
+        <div class="skill-bar-wrap"><div class="skill-info"><span>JavaScript</span><span>88%</span></div><div class="skill-track"><div class="skill-fill" data-w="88"></div></div></div>
+        <div class="skill-bar-wrap"><div class="skill-info"><span>React.js</span><span>85%</span></div><div class="skill-track"><div class="skill-fill" data-w="85"></div></div></div>
+      </div>
+      <div class="skill-card fade">
+        <h3><i class="fas fa-server"></i> Backend Development</h3>
+        <div class="skill-bar-wrap"><div class="skill-info"><span>Node.js</span><span>82%</span></div><div class="skill-track"><div class="skill-fill" data-w="82"></div></div></div>
+        <div class="skill-bar-wrap"><div class="skill-info"><span>Express.js</span><span>80%</span></div><div class="skill-track"><div class="skill-fill" data-w="80"></div></div></div>
+        <div class="skill-bar-wrap"><div class="skill-info"><span>MongoDB</span><span>78%</span></div><div class="skill-track"><div class="skill-fill" data-w="78"></div></div></div>
+        <div class="skill-bar-wrap"><div class="skill-info"><span>Python / Django</span><span>75%</span></div><div class="skill-track"><div class="skill-fill" data-w="75"></div></div></div>
+      </div>
+      <div class="skill-card fade">
+        <h3><i class="fas fa-palette"></i> Tools &amp; Design</h3>
+        <div class="skill-bar-wrap"><div class="skill-info"><span>Git &amp; GitHub</span><span>90%</span></div><div class="skill-track"><div class="skill-fill" data-w="90"></div></div></div>
+        <div class="skill-bar-wrap"><div class="skill-info"><span>Figma / Adobe XD</span><span>85%</span></div><div class="skill-track"><div class="skill-fill" data-w="85"></div></div></div>
+        <div class="skill-bar-wrap"><div class="skill-info"><span>Responsive Design</span><span>95%</span></div><div class="skill-track"><div class="skill-fill" data-w="95"></div></div></div>
+        <div class="skill-bar-wrap"><div class="skill-info"><span>SEO Optimization</span><span>80%</span></div><div class="skill-track"><div class="skill-fill" data-w="80"></div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="alt-bg">
+  <div class="container">
+    <div class="sec-hd fade">
+      <span class="sec-tag">Portfolio</span>
+      <h2 class="sec-h">Featured Projects</h2>
+      <p class="sec-d">A showcase of my recent work and capabilities</p>
+    </div>
+    <div class="filter-row">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="frontend">Frontend</button>
+      <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+      <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
+    </div>
+    <div class="projects-grid">
+      <div class="proj-card fade" data-category="fullstack">
+        <div class="proj-img-wrap"><img class="proj-img" src="images/project1.png" alt="ShopSphere E-Commerce" /></div>
+        <div class="proj-body">
+          <div class="proj-tags"><span class="ptag">React</span><span class="ptag">Node.js</span><span class="ptag">MongoDB</span></div>
+          <h3>DMG Printings Subli Tracking System</h3>
+          <p>Full-featured e-commerce platform with cart, payments, admin dashboard and real-time tracking.</p>
+          <div class="proj-actions"><a href="#" class="proj-btn solid">Details</a><a href="#" class="proj-btn outline">Live Demo</a></div>
+        </div>
+      </div>
+      <div class="proj-card fade" data-category="frontend">
+        <div class="proj-img-wrap"><img class="proj-img" src="images/project2.jpg" alt="Analytics Dashboard" /></div>
+        <div class="proj-body">
+          <div class="proj-tags"><span class="ptag">React</span><span class="ptag">Chart.js</span><span class="ptag">Tailwind</span></div>
+          <h3>DMG Car Rental Website</h3>
+          <p>Interactive data visualization dashboard with real-time charts, KPI tracking and export features.</p>
+          <div class="proj-actions"><a href="#" class="proj-btn solid">Details</a><a href="#" class="proj-btn outline">Live Demo</a></div>
+        </div>
+      </div>
+      <div class="proj-card fade" data-category="ecommerce">
+        <div class="proj-img-wrap"><img class="proj-img" src="images/project3.jpg" alt="ConnectHub Social App" /></div>
+        <div class="proj-body">
+          <div class="proj-tags"><span class="ptag">React</span><span class="ptag">Firebase</span><span class="ptag">Redux</span></div>
+          <h3>DMG Marketing Website</h3>
+          <p>Social networking platform with real-time messaging, post feeds, notifications and profiles.</p>
+          <div class="proj-actions"><a href="#" class="proj-btn solid">Details</a><a href="#" class="proj-btn outline">Live Demo</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="certifications">
+  <div class="container">
+    <div class="sec-hd fade">
+      <span class="sec-tag">Achievements</span>
+      <h2 class="sec-h">Certifications</h2>
+      <p class="sec-d">Credentials issued to Ramlie Sarmiento that validate my skills</p>
+    </div>
+    <div class="certs-grid">
+      <div class="cert-card fade">
+        <div class="cert-img-wrap"><img src="images/cert11.jpg" alt="Authenticated Digital Transcript of Certifications" /><span class="cert-ribbon">Verified</span></div>
+        <div class="cert-body"><p class="cert-issuer">Certiport</p><h3>HTML and CSS</h3><p class="cert-date"><i class="far fa-calendar-alt"></i> February 2026</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="alt-bg">
+  <div class="container">
+    <div class="sec-hd fade">
+      <span class="sec-tag">Career</span>
+      <h2 class="sec-h">Work Experience</h2>
+      <p class="sec-d">My professional path and achievements</p>
+    </div>
+    <div class="timeline fade">
+      <div class="tl-item">
+        <div class="tl-date">2020 — Present</div>
+        <div class="tl-card">
+          <h3>Full Stack Developer</h3><h4>UM Digos College</h4>
+          <p>Developed and maintained full-stack applications using the MERN stack, collaborating with cross-functional teams to deliver client projects on time.</p>
+          <ul><li>Built 15+ web applications from concept to deployment</li><li>Integrated third-party APIs for payment and authentication</li><li>Improved development workflow with CI/CD pipelines</li></ul>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-date">2019 — 2020</div>
+        <div class="tl-card">
+          <h3>Junior Web Developer</h3><h4>UM Digos College</h4>
+          <p>Started my professional journey building responsive websites and learning modern web development practices.</p>
+          <ul><li>Developed 30+ responsive websites for small businesses</li><li>Implemented SEO best practices increasing client traffic by 50%</li><li>Collaborated with designers for pixel-perfect layouts</li></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="sec-hd fade">
+      <span class="sec-tag">Get In Touch</span>
+      <h2 class="sec-h">Let's Work Together</h2>
+      <p class="sec-d">Have a project in mind? I'd love to hear about it.</p>
+    </div>
+    <div class="contact-grid fade">
+      <div class="contact-cards">
+        <div class="contact-card"><div class="contact-icon"><i class="fas fa-envelope"></i></div><div class="contact-info"><h4>Email</h4><p>ramliesarmiento04@gmail.com</p></div></div>
+        <div class="contact-card"><div class="contact-icon"><i class="fas fa-phone"></i></div><div class="contact-info"><h4>Phone</h4><p>+63 963 342 0643</p></div></div>
+        <div class="contact-card"><div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div><div class="contact-info"><h4>Location</h4><p>Digos City, Davao del Sur</p></div></div>
+      </div>
+      <form class="contact-form" id="contactForm" novalidate>
+        <input type="text"  class="form-input" placeholder="Your Name"    required />
+        <input type="email" class="form-input" placeholder="Your Email"   required />
+        <input type="text"  class="form-input" placeholder="Subject"      required />
+        <textarea           class="form-input" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn-solid" style="justify-content:center;width:100%;">Send Message <i class="fas fa-paper-plane"></i></button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">Ramlie Sarmiento</div>
+      <p class="footer-tagline">Web Developer &amp; Graphics Designer</p>
+      <div class="footer-socials">
+        <a href="#" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      </div>
+</footer>
+
+<button id="backToTop" title="Back to top" aria-label="Back to top">
+  <i class="fas fa-chevron-up"></i>
+</button>
+
+<script src="js/script.js"></script>
+</body>
+</html>
